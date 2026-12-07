@@ -1,0 +1,16 @@
+<h2>Edit Profile</h2>
+
+<form method="POST">
+
+    <input name="full_name"
+    value="{{ current_user.full_name }}"
+    placeholder="Full Name" required><br>
+
+    <input name="email"
+    type="email"
+    value="{{ current_user.email }}"
+    placeholder="Email" required><br>
+
+    <button type="submit">Update Profile</button>
+
+</form>

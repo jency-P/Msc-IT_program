@@ -1,0 +1,20 @@
+<h2>Book Details</h2>
+
+<form method="POST">
+
+    <input name="title"
+    placeholder="Book Title"
+    value="{{ book.title if book else '' }}" required><br>
+
+    <input name="author"
+    placeholder="Author"
+    value="{{ book.author if book else '' }}"><br>
+
+    <input name="year"
+    type="number"
+    placeholder="Year"
+    value="{{ book.year if book else '' }}"><br>
+
+    <button type="submit">Save Book</button>
+
+</form>
