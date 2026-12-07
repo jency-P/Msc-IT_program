@@ -1,0 +1,17 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Welcome{% endblock %}
+
+{% block content %}
+
+<div class="welcome">
+    <h1>Welcome to Fest Events!</h1>
+    <p>Discover exciting events and enjoy amazing experiences.</p>
+
+    <a href="{{ url_for('show_events') }}" class="btn">
+        Explore Events
+    </a>
+</div>
+
+{% endblock %}

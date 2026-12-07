@@ -1,0 +1,46 @@
+
+{% extends 'base.html' %}
+
+{% block title %}All Events{% endblock %}
+
+{% block content %}
+
+<h1>Available Events</h1>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Event Name</th>
+        <th>Date</th>
+        <th>Venue</th>
+        <th>Fee</th>
+        <th>Details</th>
+    </tr>
+
+    {% for event in events %}
+    <tr>
+        <td>{{ event.id }}</td>
+        <td>{{ event.name }}</td>
+        <td>{{ event.date }}</td>
+        <td>{{ event.venue }}</td>
+
+        <td>
+            {% if event.fee == 0 %}
+                FREE
+            {% else %}
+                ₹{{ event.fee }}
+            {% endif %}
+        </td>
+
+        <td>
+            <a href="{{ url_for('event_detail',
+                                event_id=event.id) }}">
+                View Details
+            </a>
+        </td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+{% endblock %}

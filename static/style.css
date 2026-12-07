@@ -1,0 +1,121 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.navbar {
+    background-color: #29245c;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.navbar a:hover {
+    color: #ffd166;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+    min-height: 65vh;
+}
+
+.welcome {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.welcome h1 {
+    color: #29245c;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #29245c;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #514a91;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 25px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #29245c;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+td a {
+    color: #29245c;
+    font-weight: bold;
+}
+
+.event-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+.event-card h1 {
+    color: #29245c;
+}
+
+footer {
+    background-color: #29245c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
